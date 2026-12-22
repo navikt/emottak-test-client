@@ -29,7 +29,7 @@
     "tailwind-merge": "^3.0.2",
     "tailwindcss-animate": "^1.0.7",
     "uuid": "^14.0.0",
-    "xml-formatter": "^3.6.6"
+    "xml-formatter": "^3.7.1"
   },
   "devDependencies": {
     "@types/node": "^20",
